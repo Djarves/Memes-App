@@ -1,0 +1,54 @@
+.app {
+    display: flex;              /* включаем флекс */
+    flex-direction: column;     /* элементы идут сверху вниз */
+    align-items: center;        /* выравнивание по центру */
+    gap: 20px;                 /* расстояние между элементами */
+}
+
+.meme-container {
+    position: relative;
+
+    width: 300px;              /* фиксированная ширина */
+    height: 300px;             /* фиксированная высота */
+    border: 2px solid #000;    /* просто чтобы видеть границы */
+
+    display: flex;             /* центрируем картинку */
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;          /* обрезает лишнее */
+}
+
+.meme-img {
+    width: 100%;               /* растягиваем по ширине */
+    height: 100%;              /* растягиваем по высоте */
+    object-fit: cover;         /* красиво вписывает картинку */
+}
+
+.meme-text {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 0 5px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    box-sizing: border-box;
+
+    text-shadow: 2px 2px 5px black;
+
+    width: 90%;              /* ограничиваем ширину */
+    text-align: center;      /* выравнивание по центру */
+
+    word-wrap: break-word;   /* перенос длинных слов */
+
+    text-transform: uppercase; /* ВСЕ БУКВЫ БОЛЬШИЕ */
+}
+
+.top {
+    top: 10px;
+}
+
+.bottom {
+    bottom: 10px;
+}

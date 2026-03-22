@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- картинка мема -->
+     <div class="meme-container">
+        <img class="js-meme-img" src="" alt="meme" width="300">
+         <!-- текст сверху -->
+        <p class="meme-text top js-top-text"></p>
+
+        <!-- текст снизу -->
+        <p class="meme-text bottom js-bottom-text"></p>
+
+     </div>
+      <!-- поля ввода -->
+        <input class="js-top-input" placeholder="Текст сверху">
+        <input class="js-bottom-input" placeholder="Текст снизу">
+
+
+         <!-- кнопка для смены мема -->
+    <button class="js-new-meme-btn">Новый мем</button>
+    <button class="js-download-btn">Скачать мем</button>
+
+
+  </div> 
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+    <script src="model.js"></script>
+    <script src="view.js"></script>
+    <script src="controller.js"></script>
+    <script src="app.js"></script>
+  
+</body>
+</html>
